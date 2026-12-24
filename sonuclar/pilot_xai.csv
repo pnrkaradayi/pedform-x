@@ -1,0 +1,62 @@
+﻿tur;sorun;sekil;oyuncu;ort_mutlak_phi
+siradan;TAT;;ilac;1.5115
+siradan;TAT;;sekil;0.2492
+siradan;TAT;;yas;0.1572
+siradan;TAT;;cinsiyet;0.0565
+siradan;TAT;;raporlayan;0.0514
+siradan;TAT;;ulke;0.4438
+siradan;TAT;;yil;0.2065
+siradan;DOZ;;ilac;0.9607
+siradan;DOZ;;sekil;0.1286
+siradan;DOZ;;yas;0.1213
+siradan;DOZ;;cinsiyet;0.0347
+siradan;DOZ;;raporlayan;0.0304
+siradan;DOZ;;ulke;0.0579
+siradan;DOZ;;yil;0.0927
+siradan;UYGULAMA;;ilac;0.9704
+siradan;UYGULAMA;;sekil;0.1489
+siradan;UYGULAMA;;yas;0.1700
+siradan;UYGULAMA;;cinsiyet;0.0545
+siradan;UYGULAMA;;raporlayan;0.0965
+siradan;UYGULAMA;;ulke;0.0415
+siradan;UYGULAMA;;yil;0.1712
+karsilastirmali;TAT;Esnek kati;yas;0.4046
+kontrol_esigi;TAT;Esnek kati;yas;0.0902
+karsilastirmali;TAT;Esnek kati;raporlayan;0.0344
+kontrol_esigi;TAT;Esnek kati;raporlayan;0.0361
+karsilastirmali;TAT;Esnek kati;ulke;0.0304
+kontrol_esigi;TAT;Esnek kati;ulke;0.0541
+karsilastirmali;TAT;Esnek kati;yil;0.0000
+kontrol_esigi;TAT;Esnek kati;yil;0.0000
+karsilastirmali;TAT;Esnek kati;cinsiyet;0.0000
+kontrol_esigi;TAT;Esnek kati;cinsiyet;0.0000
+karsilastirmali;TAT;Oral sivi;yas;0.0618
+kontrol_esigi;TAT;Oral sivi;yas;0.0269
+karsilastirmali;TAT;Oral sivi;raporlayan;0.1275
+kontrol_esigi;TAT;Oral sivi;raporlayan;0.0234
+karsilastirmali;TAT;Oral sivi;ulke;0.1719
+kontrol_esigi;TAT;Oral sivi;ulke;0.0221
+karsilastirmali;TAT;Oral sivi;yil;0.0000
+kontrol_esigi;TAT;Oral sivi;yil;0.0000
+karsilastirmali;TAT;Oral sivi;cinsiyet;0.0000
+kontrol_esigi;TAT;Oral sivi;cinsiyet;0.0000
+karsilastirmali;UYGULAMA;Oral sivi;yas;0.0370
+kontrol_esigi;UYGULAMA;Oral sivi;yas;0.0158
+karsilastirmali;UYGULAMA;Oral sivi;raporlayan;0.0483
+kontrol_esigi;UYGULAMA;Oral sivi;raporlayan;0.0050
+karsilastirmali;UYGULAMA;Oral sivi;ulke;0.0059
+kontrol_esigi;UYGULAMA;Oral sivi;ulke;0.0035
+karsilastirmali;UYGULAMA;Oral sivi;yil;0.0613
+kontrol_esigi;UYGULAMA;Oral sivi;yil;0.0193
+karsilastirmali;UYGULAMA;Oral sivi;cinsiyet;0.0119
+kontrol_esigi;UYGULAMA;Oral sivi;cinsiyet;0.0049
+karsilastirmali;URUN;Oral sivi;yas;0.0148
+kontrol_esigi;URUN;Oral sivi;yas;0.0205
+karsilastirmali;URUN;Oral sivi;raporlayan;0.0203
+kontrol_esigi;URUN;Oral sivi;raporlayan;0.0171
+karsilastirmali;URUN;Oral sivi;ulke;0.0157
+kontrol_esigi;URUN;Oral sivi;ulke;0.0154
+karsilastirmali;URUN;Oral sivi;yil;0.0000
+kontrol_esigi;URUN;Oral sivi;yil;0.0000
+karsilastirmali;URUN;Oral sivi;cinsiyet;0.0000
+kontrol_esigi;URUN;Oral sivi;cinsiyet;0.0000

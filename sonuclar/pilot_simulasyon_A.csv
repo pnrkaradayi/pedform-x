@@ -1,0 +1,19 @@
+﻿senaryo;yontem;gercek_OR;ortalama_OR;log_RMSE
+gercek OR=1.00, kontrolun gordugu gizli karistirici %100;ham;1.00;4.51;1.52
+gercek OR=1.00, kontrolun gordugu gizli karistirici %100;naif GB;1.00;3.71;1.32
+gercek OR=1.00, kontrolun gordugu gizli karistirici %100;naif GB+ilac;1.00;1.29;0.26
+gercek OR=1.00, kontrolun gordugu gizli karistirici %100;MH;1.00;1.48;0.40
+gercek OR=1.00, kontrolun gordugu gizli karistirici %100;FE-LR;1.00;1.46;0.38
+gercek OR=1.00, kontrolun gordugu gizli karistirici %100;FE-GB;1.00;1.42;0.36
+gercek OR=1.00, kontrolun gordugu gizli karistirici %100;hibrit;1.00;1.46;0.38
+gercek OR=1.00, kontrolun gordugu gizli karistirici %100;hibrit-NC tam;1.00;1.05;0.10
+gercek OR=1.00, kontrolun gordugu gizli karistirici %100;hibrit-NC kanit;1.00;1.07;0.12
+gercek OR=1.00, kontrolun gordugu gizli karistirici %0 (gizli karistirici yok);ham;1.00;3.42;1.25
+gercek OR=1.00, kontrolun gordugu gizli karistirici %0 (gizli karistirici yok);naif GB;1.00;2.76;1.04
+gercek OR=1.00, kontrolun gordugu gizli karistirici %0 (gizli karistirici yok);naif GB+ilac;1.00;0.99;0.05
+gercek OR=1.00, kontrolun gordugu gizli karistirici %0 (gizli karistirici yok);MH;1.00;1.05;0.12
+gercek OR=1.00, kontrolun gordugu gizli karistirici %0 (gizli karistirici yok);FE-LR;1.00;1.02;0.10
+gercek OR=1.00, kontrolun gordugu gizli karistirici %0 (gizli karistirici yok);FE-GB;1.00;1.03;0.07
+gercek OR=1.00, kontrolun gordugu gizli karistirici %0 (gizli karistirici yok);hibrit;1.00;1.03;0.10
+gercek OR=1.00, kontrolun gordugu gizli karistirici %0 (gizli karistirici yok);hibrit-NC tam;1.00;1.02;0.13
+gercek OR=1.00, kontrolun gordugu gizli karistirici %0 (gizli karistirici yok);hibrit-NC kanit;1.00;1.03;0.11
