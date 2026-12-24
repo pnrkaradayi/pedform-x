@@ -1,0 +1,19 @@
+﻿sorun;sekil;FDA_vaka;FDA_OR;FDA_alt;FDA_ust;KA_vaka;KA_OR;KA_alt;KA_ust;KA_p;ayni_yon
+TAT;Esnek kati;290;5.31;2.47;11.39;3;1.31;0.20;8.73;0.781;evet
+TAT;Oral sivi;290;3.59;1.37;9.46;3;0.13;0.00;3.41;0.220;hayir
+TAT;Oral toz;290;2.11;0.71;6.32;3;0.89;0.05;14.65;0.938;hayir
+OGURME;Esnek kati;213;3.94;1.90;8.18;3;0.89;0.05;14.65;0.936;hayir
+OGURME;Oral sivi;213;2.33;0.74;7.33;3;1.11;0.21;5.96;0.899;evet
+OGURME;Oral toz;213;2.84;0.98;8.24;3;0.89;0.06;14.55;0.938;hayir
+UYGULAMA;Esnek kati;1593;1.34;0.91;1.98;22;0.48;0.06;3.91;0.494;hayir
+UYGULAMA;Oral sivi;1593;0.58;0.39;0.88;22;0.20;0.04;0.99;0.048;evet
+UYGULAMA;Oral toz;1593;0.70;0.42;1.17;22;0.92;0.16;5.17;0.924;evet
+DOZ;Esnek kati;3479;1.21;0.85;1.71;99;0.70;0.17;2.83;0.616;hayir
+DOZ;Oral sivi;3479;1.50;1.03;2.20;99;0.24;0.13;0.44;0.000;hayir
+DOZ;Oral toz;3479;1.31;0.79;2.16;99;0.60;0.11;3.35;0.564;hayir
+URUN;Esnek kati;368;1.35;0.68;2.67;29;1.02;0.15;6.88;0.987;evet
+URUN;Oral sivi;368;2.11;1.21;3.68;29;2.52;0.54;11.69;0.239;evet
+URUN;Oral toz;368;2.54;0.86;7.53;29;1.36;0.26;7.18;0.714;evet
+HAZIRLAMA;Esnek kati;172;2.03;0.48;8.61;3;0.73;0.04;13.02;0.831;hayir
+HAZIRLAMA;Oral sivi;172;1.96;0.80;4.77;3;0.54;0.03;10.93;0.689;hayir
+HAZIRLAMA;Oral toz;172;2.42;1.07;5.47;3;0.86;0.05;14.18;0.916;hayir

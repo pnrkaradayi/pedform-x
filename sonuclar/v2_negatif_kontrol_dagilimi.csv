@@ -1,0 +1,79 @@
+﻿kontrol;sekil;MH_OR;FE_LR_OR;FE_GB_OR;IPTW_OR;SE_log
+Pyrexia (1419);Esnek kati;1,16;0,94;0,99;1,22;0,147
+Pyrexia (1419);Oral sivi;1,42;1,5;1,3;0,92;0,15
+Pyrexia (1419);Oral toz;1,5;1,67;1,39;0,97;0,183
+Nasopharyngitis (414);Esnek kati;0,67;0,65;0,79;1,23;0,287
+Nasopharyngitis (414);Oral sivi;2,3;1,56;1,32;1,58;0,294
+Nasopharyngitis (414);Oral toz;0,84;0,83;0,88;0,8;0,255
+Upper respiratory tract infection (158);Esnek kati;0,76;0,65;0,79;0,41;0,631
+Upper respiratory tract infection (158);Oral sivi;0,65;0,54;0,68;0,86;0,474
+Upper respiratory tract infection (158);Oral toz;3,26;1,84;1,79;4,69;0,463
+Headache (754);Esnek kati;0,62;0,58;0,71;0,67;0,165
+Headache (754);Oral sivi;0,7;0,64;0,79;0,56;0,172
+Headache (754);Oral toz;0,55;0,63;0,77;0,41;0,311
+Cough (750);Esnek kati;0,7;0,53;0,59;0,75;0,2
+Cough (750);Oral sivi;1,37;1,39;1,2;0,99;0,228
+Cough (750);Oral toz;1,26;1,15;1,13;0,94;0,225
+Influenza (348);Esnek kati;1,03;0,88;1,01;0,88;0,274
+Influenza (348);Oral sivi;1,38;1,09;1,04;1,22;0,303
+Influenza (348);Oral toz;1,21;1,15;1,01;1,27;0,263
+Ear infection (186);Esnek kati;0,93;0,76;0,96;1;0,465
+Ear infection (186);Oral sivi;2,51;3,85;1,82;3,34;0,423
+Ear infection (186);Oral toz;2,26;2,38;1,46;1,85;0,49
+Rhinorrhoea (219);Esnek kati;1,6;0,95;1,04;1,17;0,353
+Rhinorrhoea (219);Oral sivi;1,06;1,22;1,07;0,6;0,402
+Rhinorrhoea (219);Oral toz;0,89;1,22;1,16;1,01;0,367
+Sinusitis (112);Esnek kati;0,66;1,09;1,05;0,88;0,468
+Sinusitis (112);Oral sivi;0,8;0,84;1,06;1,09;0,467
+Sinusitis (112);Oral toz;1,24;1,15;0,94;1,62;0,518
+Bronchitis (107);Esnek kati;0,77;0,79;0,82;1,64;0,58
+Bronchitis (107);Oral sivi;0,5;0,75;0,7;0,93;0,442
+Bronchitis (107);Oral toz;0,74;0,9;0,97;0,8;0,541
+Conjunctivitis (52);Esnek kati;0,47;0,3;0,31;0,42;0,698
+Conjunctivitis (52);Oral sivi;2,2;1,11;0,9;1,58;0,616
+Conjunctivitis (52);Oral toz;0,94;0,95;1;0,64;0,685
+Gastroenteritis viral (128);Esnek kati;1,25;1,18;1,15;0,58;0,825
+Gastroenteritis viral (128);Oral sivi;1,34;1,03;0,84;1,54;0,655
+Gastroenteritis viral (128);Oral toz;3,72;1,8;1,38;2,77;0,393
+Urinary tract infection (148);Esnek kati;0,85;0,81;0,95;1,3;0,466
+Urinary tract infection (148);Oral sivi;1,47;1,27;1,07;1,5;0,366
+Urinary tract infection (148);Oral toz;1,26;0,82;0,98;0,84;0,442
+Pneumonia (702);Esnek kati;1,33;1,34;1,05;1,39;0,219
+Pneumonia (702);Oral sivi;0,88;0,83;0,99;0,75;0,199
+Pneumonia (702);Oral toz;1,46;1,04;1,15;1,18;0,21
+Fall (136);Esnek kati;1,37;0,9;0,96;1,67;0,546
+Fall (136);Oral sivi;0,65;0,65;0,93;0,66;0,381
+Fall (136);Oral toz;0,87;0,64;0,75;0,49;0,491
+Contusion (87);Esnek kati;2,27;2,16;1,44;2,54;0,444
+Contusion (87);Oral sivi;1,05;1,52;1,17;1,7;0,57
+Contusion (87);Oral toz;2,09;0,89;0,76;1,05;0,771
+Arthralgia (130);Esnek kati;1,35;1,27;1,1;1,93;0,431
+Arthralgia (130);Oral sivi;1,11;1,32;1,11;1,62;0,338
+Arthralgia (130);Oral toz;0,55;0,66;0,97;0,62;0,621
+Back pain (61);Esnek kati;17,53;4,42;2,31;13,04;0,971
+Back pain (61);Oral sivi;0,22;0,26;0,42;0,28;0,69
+Back pain (61);Oral toz;0,56;0,48;0,84;0,3;0,795
+Pain in extremity (186);Esnek kati;1,3;1,06;1,03;2,51;0,328
+Pain in extremity (186);Oral sivi;0,81;1,09;1,01;0,86;0,371
+Pain in extremity (186);Oral toz;1,06;0,91;1,04;1,37;0,435
+Epistaxis (246);Esnek kati;0,83;0,69;0,73;0,67;0,313
+Epistaxis (246);Oral sivi;1,22;1,02;0,95;0,56;0,378
+Epistaxis (246);Oral toz;1,05;1,41;1,36;1,45;0,321
+Insomnia (688);Esnek kati;1,06;1,04;1;1,07;0,173
+Insomnia (688);Oral sivi;1,17;1,19;1,06;1,24;0,167
+Insomnia (688);Oral toz;0,58;0,86;0,83;0,45;0,264
+Anxiety (653);Esnek kati;0,75;0,67;0,71;0,63;0,146
+Anxiety (653);Oral sivi;0,81;0,55;0,67;0,48;0,202
+Anxiety (653);Oral toz;0,56;0,55;0,75;0,26;0,29
+Dizziness (324);Esnek kati;0,47;0,42;0,62;0,59;0,284
+Dizziness (324);Oral sivi;0,65;0,6;0,79;0,81;0,227
+Dizziness (324);Oral toz;0,65;0,71;0,92;0,6;0,363
+Fatigue (606);Esnek kati;1,92;1,24;1,21;1,76;0,219
+Fatigue (606);Oral sivi;1,14;1,06;0,98;0,94;0,201
+Fatigue (606);Oral toz;1,85;1;0,97;0,84;0,329
+Seizure (2196);Esnek kati;1,14;0,9;1;0,63;0,252
+Seizure (2196);Oral sivi;1;1,02;1,05;1,21;0,088
+Seizure (2196);Oral toz;0,77;0,58;0,65;0,5;0,124
+Nasal congestion (161);Esnek kati;1,86;1,86;1,27;1,98;0,406
+Nasal congestion (161);Oral sivi;1,66;2,19;1,53;1,38;0,451
+Nasal congestion (161);Oral toz;0,49;0,58;0,57;0,56;0,409

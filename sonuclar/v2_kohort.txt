@@ -1,0 +1,39 @@
+﻿ANALIZ KOHORTU: vaka=39889 etken madde=187
+SEKIL: klasik(tablet/kapsul)=18514 esnek kati=3729 oral sivi=11694 oral toz=5952
+YAS: 0-1=7556 2-5=11989 6-11=20344
+CINSIYET kiz=15983 erkek=22052 bilinmiyor=1854 | RAPORLAYAN tuketici/yakin=20442 saglik calisani=19447 | ULKE ABD=28095 ABD disi=11794
+DONEM 2014-18=18917 2019-22=11120 2023-26=9852
+SONUC TAT toplam=293 [klasik=41 esnek=46 sivi=147 toz=59]
+SONUC OGURME toplam=213 [klasik=73 esnek=35 sivi=80 toz=25]
+SONUC UYGULAMA toplam=1642 [klasik=763 esnek=195 sivi=545 toz=139]
+SONUC DOZ toplam=3506 [klasik=793 esnek=504 sivi=1972 toz=237]
+SONUC URUN toplam=370 [klasik=111 esnek=27 sivi=182 toz=50]
+SONUC HAZIRLAMA toplam=173 [klasik=31 esnek=11 sivi=32 toz=99]
+NEGATIF KONTROL sayisi=26
+  Pyrexia (1419)
+  Nasopharyngitis (414)
+  Upper respiratory tract infection (158)
+  Headache (754)
+  Cough (750)
+  Influenza (348)
+  Ear infection (186)
+  Rhinorrhoea (219)
+  Sinusitis (112)
+  Bronchitis (107)
+  Conjunctivitis (52)
+  Gastroenteritis viral (128)
+  Urinary tract infection (148)
+  Pneumonia (702)
+  Fall (136)
+  Contusion (87)
+  Arthralgia (130)
+  Back pain (61)
+  Pain in extremity (186)
+  Epistaxis (246)
+  Insomnia (688)
+  Anxiety (653)
+  Dizziness (324)
+  Fatigue (606)
+  Seizure (2196)
+  Nasal congestion (161)
+
