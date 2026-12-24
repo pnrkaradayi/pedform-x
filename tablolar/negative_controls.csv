@@ -1,0 +1,29 @@
+meddra_preferred_term;cases_in_cohort;status
+Pyrexia;1419;retained
+Nasopharyngitis;414;retained
+Upper respiratory tract infection;158;retained
+Headache;754;retained
+Cough;750;retained
+Influenza;348;retained
+Ear infection;186;retained
+Rhinorrhoea;219;retained
+Otitis media;;dropped, below the minimum case count
+Sinusitis;112;retained
+Pharyngitis;;dropped, below the minimum case count
+Bronchitis;107;retained
+Conjunctivitis;52;retained
+Gastroenteritis viral;128;retained
+Urinary tract infection;148;retained
+Pneumonia;702;retained
+Fall;136;retained
+Contusion;87;retained
+Arthralgia;130;retained
+Back pain;61;retained
+Pain in extremity;186;retained
+Epistaxis;246;retained
+Insomnia;688;retained
+Anxiety;653;retained
+Dizziness;324;retained
+Fatigue;606;retained
+Seizure;2196;retained
+Nasal congestion;161;retained

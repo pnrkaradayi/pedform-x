@@ -1,0 +1,56 @@
+excipient_class;match_term;counts_as_sweetening_agent;counts_as_taste_masking
+Intense sweetener;ASPARTAME;yes;yes
+Intense sweetener;SUCRALOSE;yes;yes
+Intense sweetener;SACCHARIN;yes;yes
+Intense sweetener;ACESULFAME;yes;yes
+Intense sweetener;NEOTAME;yes;yes
+Intense sweetener;STEVIOL;yes;yes
+Intense sweetener;STEVIA;yes;yes
+Intense sweetener;THAUMATIN;yes;yes
+Intense sweetener;CYCLAMATE;yes;yes
+Polyol;SORBITOL;yes;no
+Polyol;XYLITOL;yes;no
+Polyol;MALTITOL;yes;no
+Polyol;ISOMALT;yes;no
+Polyol;ERYTHRITOL;yes;no
+Polyol;MANNITOL;yes;no
+Sugar;SUCROSE;yes;no
+Sugar;FRUCTOSE;yes;no
+Sugar;DEXTROSE;yes;no
+Sugar;GLUCOSE;yes;no
+Sugar;CORN SYRUP;yes;no
+Sugar;MALTODEXTRIN;yes;no
+Sugar;HONEY;yes;no
+Preservative;SODIUM BENZOATE;no;no
+Preservative;BENZOIC ACID;no;no
+Preservative;METHYLPARABEN;no;no
+Preservative;PROPYLPARABEN;no;no
+Preservative;BUTYLPARABEN;no;no
+Preservative;POTASSIUM SORBATE;no;no
+Preservative;SORBIC ACID;no;no
+Preservative;BENZYL ALCOHOL;no;no
+Preservative;BENZALKONIUM;no;no
+Preservative;PARABEN;no;no
+Solvent or surfactant;PROPYLENE GLYCOL;no;no
+Solvent or surfactant;POLYETHYLENE GLYCOL;no;no
+Solvent or surfactant;MACROGOL;no;no
+Solvent or surfactant;POLYSORBATE;no;no
+Solvent or surfactant;POLOXAMER;no;no
+Solvent or surfactant;SODIUM LAURYL SULFATE;no;no
+Solvent or surfactant;DEHYDRATED ALCOHOL;no;no
+Colourant;FD&C;no;no
+Colourant;D&C;no;no
+Colourant;TITANIUM DIOXIDE;no;no
+Colourant;FERRIC OXIDE;no;no
+Colourant;IRON OXIDE;no;no
+Colourant;ALUMINUM LAKE;no;no
+Colourant;ALUMINIUM LAKE;no;no
+Colourant;CARMINE;no;no
+Suspending agent;XANTHAN;no;no
+Suspending agent;CARBOXYMETHYLCELLULOSE;no;no
+Suspending agent;CARMELLOSE;no;no
+Suspending agent;CARRAGEENAN;no;no
+Suspending agent;GUAR;no;no
+Suspending agent;ACACIA;no;no
+Suspending agent;TRAGACANTH;no;no
+Suspending agent;ALGINATE;no;no

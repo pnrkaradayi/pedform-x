@@ -1,0 +1,96 @@
+domain_code;domain_label;role;meddra_preferred_term
+TAT;Palatability;primary outcome domain;Product taste abnormal
+TAT;Palatability;primary outcome domain;Product after taste
+TAT;Palatability;primary outcome domain;Product odour abnormal
+TAT;Palatability;primary outcome domain;Product palatability issue
+OGURME;Retching;primary outcome domain;Retching
+UYGULAMA;Administration;primary outcome domain;Wrong technique in product usage process
+UYGULAMA;Administration;primary outcome domain;Wrong technique in drug usage process
+UYGULAMA;Administration;primary outcome domain;Wrong technique in device usage process
+UYGULAMA;Administration;primary outcome domain;Product administration error
+UYGULAMA;Administration;primary outcome domain;Drug administration error
+UYGULAMA;Administration;primary outcome domain;Incorrect route of product administration
+UYGULAMA;Administration;primary outcome domain;Incorrect route of drug administration
+UYGULAMA;Administration;primary outcome domain;Drug administered in wrong device
+UYGULAMA;Administration;primary outcome domain;Wrong device used
+UYGULAMA;Administration;primary outcome domain;Product administered at inappropriate site
+UYGULAMA;Administration;primary outcome domain;Drug administered at inappropriate site
+UYGULAMA;Administration;primary outcome domain;Device use error
+UYGULAMA;Administration;primary outcome domain;Device use issue
+UYGULAMA;Administration;primary outcome domain;Product use complaint
+UYGULAMA;Administration;primary outcome domain;Product administration interrupted
+UYGULAMA;Administration;primary outcome domain;Incorrect product formulation administered
+UYGULAMA;Administration;primary outcome domain;Incorrect dosage form administered
+UYGULAMA;Administration;primary outcome domain;Wrong dosage form
+DOZ;Dosing;primary outcome domain;Incorrect dose administered
+DOZ;Dosing;primary outcome domain;Incorrect dosage administered
+DOZ;Dosing;primary outcome domain;Incorrect dose administered by device
+DOZ;Dosing;primary outcome domain;Incorrect dose administered by product
+DOZ;Dosing;primary outcome domain;Accidental overdose
+DOZ;Dosing;primary outcome domain;Accidental underdose
+DOZ;Dosing;primary outcome domain;Underdose
+DOZ;Dosing;primary outcome domain;Overdose
+DOZ;Dosing;primary outcome domain;Extra dose administered
+DOZ;Dosing;primary outcome domain;Wrong dose
+DOZ;Dosing;primary outcome domain;Medication overdose
+URUN;Product quality;primary outcome domain;Product physical issue
+URUN;Product quality;primary outcome domain;Product physical consistency issue
+URUN;Product quality;primary outcome domain;Liquid product physical issue
+URUN;Product quality;primary outcome domain;Product colour issue
+URUN;Product quality;primary outcome domain;Product deposit
+URUN;Product quality;primary outcome domain;Product residue present
+URUN;Product quality;primary outcome domain;Product leakage
+URUN;Product quality;primary outcome domain;Product container issue
+URUN;Product quality;primary outcome domain;Product container seal issue
+URUN;Product quality;primary outcome domain;Product closure issue
+URUN;Product quality;primary outcome domain;Product dropper issue
+URUN;Product quality;primary outcome domain;Product formulation issue
+URUN;Product quality;primary outcome domain;Product adhesion issue
+URUN;Product quality;primary outcome domain;Product dosage form issue
+URUN;Product quality;primary outcome domain;Product coating issue
+URUN;Product quality;primary outcome domain;Product contamination physical
+URUN;Product quality;primary outcome domain;Product gel formation
+URUN;Product quality;primary outcome domain;Product measured potency issue
+HAZIRLAMA;Preparation;primary outcome domain;Product preparation error
+HAZIRLAMA;Preparation;primary outcome domain;Product preparation issue
+HAZIRLAMA;Preparation;primary outcome domain;Intercepted product preparation error
+HAZIRLAMA;Preparation;primary outcome domain;Product reconstitution quality issue
+HAZIRLAMA;Preparation;primary outcome domain;Product reconstitution issue
+HAZIRLAMA;Preparation;primary outcome domain;Product solubility abnormal
+DISGEZI;Taste disorder;specificity control, excluded from the 18 tests;Dysgeusia
+DISGEZI;Taste disorder;specificity control, excluded from the 18 tests;Taste disorder
+DISGEZI;Taste disorder;specificity control, excluded from the 18 tests;Ageusia
+DISGEZI;Taste disorder;specificity control, excluded from the 18 tests;Hypogeusia
+DISGEZI;Taste disorder;specificity control, excluded from the 18 tests;Parageusia
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Product size issue
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Product shape issue
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Choking
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Choking sensation
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Foreign body in throat
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Foreign body in gastrointestinal tract
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Foreign body in respiratory tract
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Foreign body aspiration
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Sensation of foreign body
+YUTMA;Swallowing;defined in code, not used in the reported analysis;Oesophageal obstruction
+CIHAZ;Device;defined in code, not used in the reported analysis;Device leakage
+CIHAZ;Device;defined in code, not used in the reported analysis;Device malfunction
+CIHAZ;Device;defined in code, not used in the reported analysis;Device breakage
+CIHAZ;Device;defined in code, not used in the reported analysis;Device failure
+CIHAZ;Device;defined in code, not used in the reported analysis;Device defective
+CIHAZ;Device;defined in code, not used in the reported analysis;Device issue
+CIHAZ;Device;defined in code, not used in the reported analysis;Device occlusion
+CIHAZ;Device;defined in code, not used in the reported analysis;Device mechanical issue
+CIHAZ;Device;defined in code, not used in the reported analysis;Device delivery system issue
+CIHAZ;Device;defined in code, not used in the reported analysis;Drug delivery system malfunction
+CIHAZ;Device;defined in code, not used in the reported analysis;Drug delivery system issue
+CIHAZ;Device;defined in code, not used in the reported analysis;Needle issue
+CIHAZ;Device;defined in code, not used in the reported analysis;Syringe issue
+CIHAZ;Device;defined in code, not used in the reported analysis;Drug dose omission by device
+KONTROL;Lumped control;lumped pilot control, superseded by the 26 separate negative controls;Pyrexia
+KONTROL;Lumped control;lumped pilot control, superseded by the 26 separate negative controls;Nasopharyngitis
+KONTROL;Lumped control;lumped pilot control, superseded by the 26 separate negative controls;Upper respiratory tract infection
+KONTROL;Lumped control;lumped pilot control, superseded by the 26 separate negative controls;Headache
+KONTROL;Lumped control;lumped pilot control, superseded by the 26 separate negative controls;Cough
+KONTROL;Lumped control;lumped pilot control, superseded by the 26 separate negative controls;Influenza
+KONTROL;Lumped control;lumped pilot control, superseded by the 26 separate negative controls;Ear infection
+KONTROL;Lumped control;lumped pilot control, superseded by the 26 separate negative controls;Rhinorrhoea
