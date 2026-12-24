@@ -1,0 +1,33 @@
+﻿                                               vaka   ilac     TAT  OGURMEUYGULAMA     DOZ    URUNHAZIRLAMA
+----------------------------------------------------------------------------------------------------------
+0) yuklenen tum pediatrik vaka              158,234   1665     397     424   8,981   9,583   1,330     881
+1) alti sekil sinifindan biri                49,739    811     329     316   2,049   4,218     451     197
+
+adim 1'de dusen 108,495 vakanin sekilleri:
+   Enjeksiyon                      82,708   bu sekilde TAT vakasi: 47
+   Enjeksiyon tozu                 14,686   bu sekilde TAT vakasi: 4
+   Diger                            6,262   bu sekilde TAT vakasi: 6
+   Inhaler                          3,749   bu sekilde TAT vakasi: 11
+   Bant                             1,090   bu sekilde TAT vakasi: 0
+
+2) her iki kol + ilac basina >=1 vaka        40,147    240     299     215   1,656   3,537     372     176
+2) her iki kol + ilac basina >=2 vaka        40,147    240     299     215   1,656   3,537     372     176
+2) her iki kol + ilac basina >=3 vaka        40,127    230     298     214   1,655   3,534     372     176
+2) her iki kol + ilac basina >=5 vaka        40,069    214     298     214   1,654   3,529     372     175
+2) her iki kol + ilac basina >=10 vaka       39,889    187     293     213   1,642   3,506     370     173
+
+min=1 icin sonuc vakalarinin sekil dagilimi [klasik/esnek/sivi/toz]:
+   TAT           299  [42/46/152/59]
+   OGURME        215  [73/35/82/25]
+   UYGULAMA     1656  [771/195/549/141]
+   DOZ          3537  [814/507/1979/237]
+   URUN          372  [111/27/183/51]
+   HAZIRLAMA     176  [33/11/32/100]
+min=10 icin sonuc vakalarinin sekil dagilimi [klasik/esnek/sivi/toz]:
+   TAT           293  [41/46/147/59]
+   OGURME        213  [73/35/80/25]
+   UYGULAMA     1642  [763/195/545/139]
+   DOZ          3506  [793/504/1972/237]
+   URUN          370  [111/27/182/50]
+   HAZIRLAMA     173  [31/11/32/99]
+
