@@ -1,0 +1,14 @@
+﻿kohort vaka=39889 ilac=187
+TAT vakasi=293  DISGEZI vakasi=165  ikisi birden=26
+sekil dagilimi [klasik/esnek/sivi/toz]:
+   TAT       [41/46/147/59]
+   DISGEZI   [43/44/56/22]
+
+domain;form;cases;OR;lo;hi;p
+TAT;Esnek kati;293;5.84;2.76;12.36;0.000
+TAT;Oral sivi;293;3.50;1.48;8.31;0.004
+TAT;Oral toz;293;1.95;0.66;5.75;0.229
+DISGEZI;Esnek kati;165;5.52;2.44;12.49;0.000
+DISGEZI;Oral sivi;165;1.78;0.84;3.79;0.134
+DISGEZI;Oral toz;165;2.45;0.84;7.12;0.099
+
