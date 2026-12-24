@@ -1,0 +1,50 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Pınar Karadayı Ataş
+
+Everything in this repository — the analysis code, the derived result tables
+and the documentation — is licensed under the Creative Commons Attribution
+4.0 International License.
+
+You are free to:
+
+  Share  — copy and redistribute the material in any medium or format
+  Adapt  — remix, transform, and build upon the material for any purpose,
+           including commercially
+
+under the following term:
+
+  Attribution — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made. You may do so in any
+  reasonable manner, but not in any way that suggests the licensor endorses
+  you or your use.
+
+No warranties are given. The license may not give you all of the permissions
+necessary for your intended use.
+
+The full legal code is at:
+
+    https://creativecommons.org/licenses/by/4.0/legalcode
+
+A human-readable summary is at:
+
+    https://creativecommons.org/licenses/by/4.0/
+
+
+HOW TO CITE
+
+Please cite the paper this code accompanies:
+
+  Karadayı Ataş, P. Calibrated hybrid learning with contrastive attribution
+  for dosage form effects on medicine acceptability in young children.
+  Submitted to the European Journal of Pharmaceutics and Biopharmaceutics.
+
+
+SOURCE DATA
+
+The raw data analysed here is not covered by this license and is not
+redistributed in this repository. The FAERS quarterly files are published by
+the United States Food and Drug Administration, the Canada Vigilance extracts
+by Health Canada, and the National Drug Code directory and structured product
+label data by the Food and Drug Administration through the openFDA service.
+All are public and freely downloadable from their publishers.
